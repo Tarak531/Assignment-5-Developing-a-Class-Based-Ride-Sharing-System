@@ -1,0 +1,24 @@
+===== Ride Sharing System: Polymorphism Demo =====
+
+Ride ID: R101 | Type: Standard | Pickup: Campus | Dropoff: Airport | Distance: 8.5 | Fare: $12.7
+Ride ID: R102 | Type: Premium | Pickup: Downtown | Dropoff: Hotel | Distance: 5.0 | Fare: $17.0
+Ride ID: R103 | Type: Standard | Pickup: Library | Dropoff: Mall | Distance: 3.2 | Fare: $6.34
+
+Total Fare for All Rides: $36.04
+
+===== Driver Information =====
+Driver ID: D201
+Name: Alex Johnson
+Rating: 4.9
+Completed/Assigned Rides: 3
+  - R101 (Standard)
+  - R102 (Premium)
+  - R103 (Standard)
+
+===== Rider Information =====
+Rider ID: U301
+Name: Maya Patel
+Ride History: 3 ride(s)
+  - R101 from Campus to Airport
+  - R102 from Downtown to Hotel
+  - R103 from Library to Mall
